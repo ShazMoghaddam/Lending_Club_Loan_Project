@@ -2,6 +2,13 @@
 
 All notable changes to this project are listed here. Versions are dated by month, like `v2026.11`.
 
+## Unreleased
+
+- bezel-charts is now pinned to exactly 1.12.0 instead of a minimum version. The checks redraw every chart
+  and compare it byte for byte, so a new Bezel Charts release could fail them on unrelated pull requests.
+  Future upgrades come as a Dependabot pull request, with the charts redrawn on that branch before merging
+- Charts redrawn with Bezel Charts 1.12.0. The numbers are unchanged; only small drawing details differ
+
 ## v2026.11 · November 2026
 
 A full rebuild, from a single notebook into a tested, reproducible analysis.
