@@ -11,7 +11,6 @@ them is typed in by hand.
 
 from __future__ import annotations
 
-import random
 import re
 import sys
 from pathlib import Path
@@ -218,9 +217,6 @@ def replace_block(text: str, name: str, body: str) -> str:
 
 
 def main() -> None:
-    # bezel-charts gives each gradient a random id so charts can share a page. A fixed seed keeps the
-    # files identical between runs, so a rebuild only shows up in git when something really changed.
-    random.seed(2026)
     CHARTS.mkdir(exist_ok=True)
     for name, draw in charts.ALL.items():
         draw().save(CHARTS / f"{name}.svg")
