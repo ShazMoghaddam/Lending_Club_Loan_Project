@@ -1,0 +1,51 @@
+{
+  "options": {
+    "color": [
+      "#6E70F0",
+      "#D99A0E"
+    ],
+    "decimals": 1,
+    "heading": "Cents repaid above each $1 lent, by grade, before fees",
+    "height": 230,
+    "labels": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "series": [
+      "3-year loans",
+      "5-year loans"
+    ],
+    "showValues": true,
+    "stat": "none",
+    "suffix": "¢",
+    "theme": "light",
+    "values": [
+      [
+        7.3,
+        9,
+        8.7,
+        8.1,
+        6.4,
+        5.3,
+        3.7
+      ],
+      [
+        13,
+        15.8,
+        19.1,
+        18.7,
+        20.4,
+        19.3,
+        19.5
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

@@ -1,0 +1,19 @@
+{
+  "options": {
+    "heading": "Defaults, grade A and G",
+    "labels": [
+      "A",
+      "G"
+    ],
+    "max": 100,
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      5.5,
+      37.4
+    ],
+    "width": 270
+  },
+  "spec": "bezel-charts/1",
+  "type": "ring"
+}

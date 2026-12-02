@@ -1,0 +1,16 @@
+{
+  "options": {
+    "heading": "Default rate",
+    "labels": [
+      "of loans defaulted"
+    ],
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      14.9
+    ],
+    "width": 270
+  },
+  "spec": "bezel-charts/1",
+  "type": "gauge"
+}

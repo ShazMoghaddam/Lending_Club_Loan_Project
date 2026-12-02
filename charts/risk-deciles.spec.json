@@ -1,0 +1,40 @@
+{
+  "options": {
+    "decimals": 0,
+    "heading": "Share defaulting, later loans sorted into ten groups by predicted risk, 1 is safest",
+    "height": 210,
+    "labels": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "showValues": true,
+    "stat": "none",
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      [
+        5.6,
+        7.4,
+        10,
+        12.4,
+        13.9,
+        15,
+        17.9,
+        18.8,
+        21.3,
+        25
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}
