@@ -1,0 +1,27 @@
+{
+  "options": {
+    "decimals": 2,
+    "heading": "How well each method ranks risk on later loans. 0.5 is a coin flip, 1 is perfect",
+    "horizontal": true,
+    "labels": [
+      "Lender's sub-grade alone",
+      "Applicant data plus interest rate",
+      "Applicant data, logistic regression",
+      "Applicant data, gradient boosting"
+    ],
+    "showValues": true,
+    "stat": "none",
+    "theme": "light",
+    "values": [
+      [
+        0.67,
+        0.66,
+        0.63,
+        0.63
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

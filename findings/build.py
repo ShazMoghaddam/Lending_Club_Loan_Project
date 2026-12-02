@@ -219,7 +219,7 @@ def replace_block(text: str, name: str, body: str) -> str:
 def main() -> None:
     CHARTS.mkdir(exist_ok=True)
     for name, draw in charts.ALL.items():
-        draw().save(CHARTS / f"{name}.svg")
+        draw().save(CHARTS / f"{name}.svg", spec=True)
     f = facts()
     REPORT.write_text(report(f), encoding="utf-8")
     README.write_text(replace_block(README.read_text(encoding="utf-8"), "key-findings", key_findings(f)), encoding="utf-8")

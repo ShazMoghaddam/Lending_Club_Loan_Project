@@ -1,0 +1,45 @@
+{
+  "options": {
+    "color": [
+      "#6E70F0",
+      "#D99A0E"
+    ],
+    "decimals": 1,
+    "heading": "Share of 3-year loans that defaulted, same grade, two years apart",
+    "height": 230,
+    "labels": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "series": [
+      "Issued 2013",
+      "Issued 2015"
+    ],
+    "showValues": true,
+    "stat": "none",
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      [
+        4.6,
+        9.8,
+        15.3,
+        20.4,
+        23.3
+      ],
+      [
+        5.4,
+        11.9,
+        19.4,
+        26.2,
+        32.8
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

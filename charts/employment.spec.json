@@ -1,0 +1,30 @@
+{
+  "options": {
+    "decimals": 1,
+    "heading": "Share of loans that defaulted, by time in current job",
+    "height": 200,
+    "labels": [
+      "Under 1 year",
+      "1 to 4 years",
+      "5 to 9 years",
+      "10 years or more",
+      "Not given"
+    ],
+    "showValues": true,
+    "stat": "none",
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      [
+        15.3,
+        14.8,
+        14.9,
+        13.8,
+        20.9
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

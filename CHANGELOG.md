@@ -16,6 +16,10 @@ All notable changes to this project are listed here. Versions are dated by month
 - The checks can be run by hand from the Actions tab
 - Removed the fixed random seed from the chart scripts. Bezel Charts has drawn the same SVG every time since
   1.11.0, so it was no longer needed. The charts are unchanged
+- Each chart now has a data snapshot next to it (`charts/<name>.spec.json`, from Bezel Charts 1.13.0): the
+  exact data and options it was drawn from. If a future Bezel Charts release changes what a chart says, not
+  just how it looks, the Redraw charts workflow stops and asks for a look instead of committing. Bezel Charts
+  is now 1.13.0, which draws every chart exactly as before
 
 ## v2026.11 · November 2026
 

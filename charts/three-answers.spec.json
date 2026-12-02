@@ -1,0 +1,32 @@
+{
+  "options": {
+    "color": [
+      "#B7B8F7",
+      "#B7B8F7",
+      "#6E70F0"
+    ],
+    "decimals": 1,
+    "heading": "Share of loans that defaulted, measured three ways",
+    "highlight": "none",
+    "horizontal": true,
+    "labels": [
+      "First version's label",
+      "Finished loans only",
+      "Loans with time to finish"
+    ],
+    "showValues": true,
+    "stat": "none",
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      [
+        12.8,
+        20,
+        14.9
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}
